@@ -1,0 +1,15 @@
+/.venv/
+/data/
+/runs/
+/submission_candidate/
+/.idea/
+/.vscode/
+__pycache__/
+*.py[cod]
+*.npz
+*.pt
+!/final_model/best_model.pt
+*.rar
+*.zip
+.env
+.env.*

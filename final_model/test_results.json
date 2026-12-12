@@ -1,0 +1,13 @@
+{
+  "test_accuracy": 0.9553,
+  "test_accuracy_percent": 95.53,
+  "test_macro_f1": 0.955302222411983,
+  "test_macro_f1_percent": 95.5302222411983,
+  "test_time_sec": 85.24788300000364,
+  "test_samples": 10000,
+  "batch_size": 8,
+  "device": "cuda",
+  "test_device_type": "GPU",
+  "test_gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "test_cpu_name": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel"
+}

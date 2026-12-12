@@ -1,0 +1,17 @@
+{
+  "checkpoint_bytes": 468953,
+  "checkpoint_sha256": "d293c7509e14740cad16fdff7d41472d82f6021b09013782225af6eca2536191",
+  "model_sha256": "0af04dcc560b4bab5efd17e84065da21e521d607febe93f86b925c22147316c6",
+  "val": {
+    "correct": 5766,
+    "samples": 6000,
+    "batch_size": 8,
+    "accuracy": 0.961
+  },
+  "train": {
+    "correct": 53435,
+    "samples": 54000,
+    "batch_size": 128,
+    "accuracy": 0.989537037037037
+  }
+}
